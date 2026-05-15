@@ -1,0 +1,86 @@
+{
+  "auc_roc": 0.9222,
+  "n_treino": 5694,
+  "n_teste": 1424,
+  "taxa_inadimplencia": 0.0773,
+  "scale_pos_weight": 11.94,
+  "matriz_confusao": [
+    [
+      1259,
+      55
+    ],
+    [
+      30,
+      80
+    ]
+  ],
+  "classification_report": {
+    "Adimplente": {
+      "precision": 0.9767261442979054,
+      "recall": 0.9581430745814308,
+      "f1-score": 0.9673453707260853,
+      "support": 1314.0
+    },
+    "Inadimplente": {
+      "precision": 0.5925925925925926,
+      "recall": 0.7272727272727273,
+      "f1-score": 0.6530612244897959,
+      "support": 110.0
+    },
+    "accuracy": 0.9403089887640449,
+    "macro avg": {
+      "precision": 0.784659368445249,
+      "recall": 0.842707900927079,
+      "f1-score": 0.8102032976079405,
+      "support": 1424.0
+    },
+    "weighted avg": {
+      "precision": 0.9470529064555007,
+      "recall": 0.9403089887640449,
+      "f1-score": 0.9430678032499675,
+      "support": 1424.0
+    }
+  },
+  "top_features": [
+    [
+      "media_atraso_dias",
+      0.1941840946674347
+    ],
+    [
+      "uf_enc",
+      0.11630356311798096
+    ],
+    [
+      "score_quantidade_v2",
+      0.09954831004142761
+    ],
+    [
+      "dias_para_vencer",
+      0.08622658997774124
+    ],
+    [
+      "indicador_liquidez_quantitativo_3m",
+      0.07498492300510406
+    ],
+    [
+      "score_materialidade_evolucao",
+      0.0700647160410881
+    ],
+    [
+      "score_materialidade_v2",
+      0.06846871972084045
+    ],
+    [
+      "share_vl_inad_pag_bol_6_a_15d",
+      0.06413126736879349
+    ],
+    [
+      "sacado_indice_liquidez_1m",
+      0.053866319358348846
+    ],
+    [
+      "vlr_nominal",
+      0.05121408402919769
+    ]
+  ]
+}
